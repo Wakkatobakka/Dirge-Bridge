@@ -1,5 +1,7 @@
 # Dirge Bridge
 
+<p align="center"><img src="Dirge_Bridge_GitHub.jpg" alt="Dirge of Cerberus: Lost Episode" width="90%"></p>
+
 Play the original DoJa edition of **Dirge of Cerberus: Final Fantasy VII – Lost Episode** in English on Android. This standalone app runs the game with its original audio and checkpoints, plus touch controls and remappable Bluetooth controller support.
 
 **[Download Dirge Bridge v0.3.8](https://github.com/Wakkatobakka/Dirge-Bridge/releases/download/v0.3.8/Dirge_Bridge_v0.3.8.apk)** · [Release notes](https://github.com/Wakkatobakka/Dirge-Bridge/releases/tag/v0.3.8)
