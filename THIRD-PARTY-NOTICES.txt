@@ -1,4 +1,4 @@
-Dirge Bridge v0.2.0 — Third-Party Notice
+Dirge Bridge — Third-Party Notices
 
 G.726 / G.723-16 ADPCM algorithm
 --------------------------------
@@ -10,3 +10,19 @@ unrestricted use, and that users may copy or modify it without charge.
 The port is included solely to decode the 2-bit ADPM audio streams already
 present in a user's legally obtained Lost Episode game data. No game audio is
 included in the redistributable bridge or preservation package.
+
+On-device preparation (v0.3.8)
+----------------------------
+The standalone app uses R8/D8 and ASM to prepare the compatible game
+archive supplied by the user. It also packages Android libcore Java
+reference classes used by that compiler. The full notices are included
+in the APK at these paths:
+
+  assets/notices/R8-LICENSE.txt
+  assets/notices/ASM-BSD-3-Clause.txt
+  assets/notices/Android-libcore-NOTICES.txt
+
+R8 non-library code is distributed under the BSD 3-Clause License.
+Its bundled dependencies have their own licenses listed in the R8
+notice. The ASM notice includes its BSD 3-Clause terms. The Android
+libcore notices identify the applicable terms for those classes.

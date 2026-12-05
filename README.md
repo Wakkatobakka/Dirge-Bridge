@@ -1,85 +1,38 @@
-
-![Dirge Bridge](Dirge_Bridge_GitHub.jpg)
-
 # Dirge Bridge
 
-Dirge Bridge is an independent Android compatibility project that makes **Final Fantasy VII: Dirge of Cerberus – Lost Episode** playable on modern Android devices, with English text, audio, and touchscreen controls.
+Play the original DoJa edition of **Dirge of Cerberus: Final Fantasy VII – Lost Episode** in English on Android. This standalone app runs the game with its original audio and checkpoints, plus touch controls and remappable Bluetooth controller support.
 
-## Play with Omni Player
+**[Download Dirge Bridge v0.3.8](https://github.com/Wakkatobakka/Dirge-Bridge/releases/download/v0.3.8/Dirge_Bridge_v0.3.8.apk)** · [Release notes](https://github.com/Wakkatobakka/Dirge-Bridge/releases/tag/v0.3.8)
 
-For a streamlined way to play **Dirge of Cerberus: Lost Episode**, I recommend **Omni Player**.
+Android 9 or newer is required. You supply the game files.
 
-Omni includes this game's compatibility bridge and can import the complete English-patched game archive directly, without the standalone Windows Payload Builder. Follow the guide below to make sure you have the full package, including the SD chapter data.
+## Install and play
 
-**[Download Omni Player](https://github.com/Wakkatobakka/Omni-Player/releases) · [Game files and setup guide](https://github.com/Wakkatobakka/Omni-Player/blob/main/GAME_GUIDE.md#dirge-of-cerberus-lost-episode)**
+1. Install the APK. If you already use standalone Dirge Bridge, install it over your current copy to keep your imported data and checkpoints.
+2. For a first-time setup, get the full **DoJa English 1.0** release and its **SD Card Data**. The ZIP needs the English game JAR, the JAM descriptor, the scratchpad, and all 15 SD chapter JARs. In Keitai World Launcher, look for `[ENGLISH PATCH] Final Fantasy 7 - Dirge of Cerberus - Lost Episode`. [Keitai World Launcher](https://keitaiarchive.org/downloads.html) · [English patch project](https://github.com/Yuvi-App/DoC-LE-English-Translation)
+3. Keep the game files and SD data in one ZIP. If the chapter downloads are separate, put the 15 chapter JARs in an `sd/` folder inside the ZIP.
+4. Open Dirge Bridge, tap **Import Game Data ZIP**, and choose that ZIP. The app prepares and verifies the files on your Android device, then opens the game.
 
-Requires **Android 11+ / ARM64**. Original game files are not included.
+Already have a ZIP made with the old Windows Payload Builder? It still imports. The original tool is available with the [v0.2.4 release](https://github.com/Wakkatobakka/Dirge-Bridge/releases/tag/v0.2.4).
 
-To use the dedicated standalone Dirge Bridge app, follow the instructions below.
+## Controls and checkpoints
 
----
-## Quick start
+- Pair a Bluetooth controller in Android, then open **⋮ → Controls → Controller mapping**. Tap **Hide Controls** for controller play with the touch buttons out of the way.
+- Use **Original Controls** to open the handset keypad and **D-Pad Return** to switch back. Portrait and landscape layouts are available under **⋮ → Screen orientation**.
+- Use the game's **Continue** to resume from an original checkpoint. Export or restore checkpoints under **⋮ → Game files → Checkpoint vault**.
+- The game's **Exit** and Android Back both close the standalone game session.
 
-1. Open the [Releases](https://github.com/Wakkatobakka/Dirge-Bridge/releases/tag/v0.2.4) page and download `Dirge_Bridge_v0.2.4.apk`.
-2. Install the APK on your Android device.
-3. Prepare your English game-data ZIP using the instructions below.
-4. Open Dirge Bridge and choose **Import English game data ZIP**.
-5. Select your prepared ZIP.
-6. Once the import is verified, choose **Enter Lost Episode**.
+## Help
 
-**Note:** Dirge Bridge does not include the original game files. You will need compatible Lost Episode game data.
+For a crash, import problem, or controller issue, include your Android device, app version, and the steps that led to it. **Save Report** writes a diagnostic text file to Downloads so you can include it with an issue. [Dirge Bridge issues](https://github.com/Wakkatobakka/Dirge-Bridge/issues)
 
-## Preparing the game-data ZIP
+Lost Episode is also available through [Omni Player](https://github.com/Wakkatobakka/Omni-Player). This download is the dedicated Dirge Bridge app.
 
-You can obtain the original Lost Episode files through **Keitai World Launcher**.
+## Credits
 
-[Keitai Archive](https://keitaiarchive.org/)
+**English 1.0 patch** — Translation by TurquoiseHammer. Hacking by Yuvi. Playtesting by Yuvi, TurquoiseHammer, and Odysseus. Special thanks to Shinra Archaeology. [English patch project](https://github.com/Yuvi-App/DoC-LE-English-Translation)
 
-[Download Keitai World Launcher](https://keitaiarchive.org/downloads.html)
+**Recovery** — Thanks to Yuvi, Naoya Shinota, and the Keitai preservation community for making the full release accessible. [Yuvi’s recovery account](https://medium.com/@yuviapp/the-story-to-save-a-couple-of-lost-keitai-games-1be4ede27c75)
 
-Once installed, download both:
+**Android bridge** — Wakkatobakka. An independent, heavily AI-assisted preservation project. Original game content belongs to its respective rights holders. [Third-party notices](THIRD-PARTY-NOTICES.txt)
 
-1. **Final Fantasy VII: Dirge of Cerberus – Lost Episode** (original Japanese game package).
-2. The separate **SD Card Data** download.
-
-Keep both downloads as ZIPs or folders. You don't need to combine them manually.
-
-You'll also need the English translation patch:
-
-[Lost Episode English Translation – Yuvi / TurquoiseHammer](https://github.com/Yuvi-App/DoC-LE-English-Translation)
-
-### Build your import ZIP (Windows)
-
-Download **Dirge Bridge Payload Builder v0.2.1** from the [v0.2.4 release](https://github.com/Wakkatobakka/Dirge-Bridge/releases/tag/v0.2.4).
-
-Before running the builder, install Android SDK Platform 35 and Android SDK Build-Tools 35.0.0 using Android Studio's SDK Manager.
-
-1. Extract the Payload Builder ZIP.
-2. Double-click `RUN-PAYLOAD-BUILDER-WINDOWS.bat`.
-3. Select your original Lost Episode game package and SD Card Data download.
-4. Choose **Yes** when asked if you're starting from the original Japanese game, then select your `DoCLE-Eng1.0.xdelta` translation patch.
-5. Choose where to save the finished package.
-6. Import the generated `Dirge_Lost_Episode_English_Data_for_Dirge_Bridge_v0.2.4.zip` into Dirge Bridge on your Android device.
-
-Once verified, you're ready to play.
-
-## Compatibility
-
-Dirge Bridge v0.2.4 has been tested on a Samsung Galaxy S25 Ultra running Android 16.
-
-Working features include graphics, English text, game audio, touchscreen controls, original checkpoint saving, and pause/resume functionality.
-
-Compatibility with other Android devices and versions may vary.
-
-## Translation attribution
-
-The English translation used with Dirge Bridge is credited to:
-
-- **Translation:** TurquoiseHammer
-- **Hacking:** Yuvi
-- **Playtesting:** Yuvi, TurquoiseHammer, Odysseus
-- **Special thanks:** Shinra Archaeology
-
-Dirge Bridge is an independent compatibility project and is not affiliated with Square Enix or NTT DOCOMO.
-
-Third-party acknowledgments are available in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
